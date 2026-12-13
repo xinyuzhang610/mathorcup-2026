@@ -1,0 +1,6 @@
+stage,n_jobs,Q1_search_rows,Q1_independent_replay_rows,note
+smoke,6,3600,3600,development smoke before full freeze; retained separately
+smoke_sparse_A,2,1200,1200,development smoke before full freeze; retained separately
+smoke_exact_B,2,1200,1200,development smoke before full freeze; retained separately
+smoke_v2,6,3600,3600,development smoke before full freeze; retained separately
+results,258,154800,516,formal fixed comparison

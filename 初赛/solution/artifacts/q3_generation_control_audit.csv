@@ -1,0 +1,3 @@
+variant,field,role,training_median,generated_min,generated_max,generated_sd,fixed_to_training_median
+final_reconstructed,X3.methyl.2.butenal,internal_standard,6.001691723,6.001691723,6.001691723,8.881784197001252e-16,True
+joint_baseline,X3.methyl.2.butenal,internal_standard,6.001691723,6.001691723,6.001691723,8.881784197001252e-16,True

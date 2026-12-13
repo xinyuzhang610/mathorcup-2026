@@ -1,0 +1,25 @@
+﻿target,feature,compound,bootstrap_top3_frequency,method,measure,n_source_beers,mean,sd,min,max
+acidity,lactic_acid.mg.L.,Lactic acid,1.0,gaussian_ot_sparse,chemical_scaled,11,0.0,0.0,0.0,0.0
+acidity,lactic_acid.mg.L.,Lactic acid,1.0,gaussian_ot_sparse,sensory_raw,11,0.0,0.0,0.0,0.0
+acidity,lactic_acid.mg.L.,Lactic acid,1.0,mean_shift_baseline,chemical_scaled,11,0.0,0.0,0.0,0.0
+acidity,lactic_acid.mg.L.,Lactic acid,1.0,mean_shift_baseline,sensory_raw,11,0.0,0.0,0.0,0.0
+X4vg,X4VG,4-vinylguaiacol,1.0,gaussian_ot_sparse,chemical_scaled,11,0.0,0.0,0.0,0.0
+X4vg,X4VG,4-vinylguaiacol,1.0,gaussian_ot_sparse,sensory_raw,11,0.0,0.0,0.0,0.0
+X4vg,X4VG,4-vinylguaiacol,1.0,mean_shift_baseline,chemical_scaled,11,0.0,0.0,0.0,0.0
+X4vg,X4VG,4-vinylguaiacol,1.0,mean_shift_baseline,sensory_raw,11,0.0,0.0,0.0,0.0
+alcohol,ethanol..v.v.,Ethanol,1.0,gaussian_ot_sparse,chemical_scaled,11,0.0,0.0,0.0,0.0
+alcohol,ethanol..v.v.,Ethanol,1.0,gaussian_ot_sparse,sensory_raw,11,0.0,0.0,0.0,0.0
+alcohol,ethanol..v.v.,Ethanol,1.0,mean_shift_baseline,chemical_scaled,11,0.0,0.0,0.0,0.0
+alcohol,ethanol..v.v.,Ethanol,1.0,mean_shift_baseline,sensory_raw,11,0.0,0.0,0.0,0.0
+co2,ethyl_octanoate,Ethyl octanoate,0.94,gaussian_ot_sparse,chemical_scaled,11,0.0,0.0,0.0,0.0
+co2,ethyl_octanoate,Ethyl octanoate,0.94,gaussian_ot_sparse,sensory_raw,11,0.0,0.0,0.0,0.0
+co2,ethyl_octanoate,Ethyl octanoate,0.94,mean_shift_baseline,chemical_scaled,11,0.0,0.0,0.0,0.0
+co2,ethyl_octanoate,Ethyl octanoate,0.94,mean_shift_baseline,sensory_raw,11,0.0,0.0,0.0,0.0
+F_esters_ethac,ethyl_acetate,Ethyl acetate,0.88,gaussian_ot_sparse,chemical_scaled,11,0.0,0.0,0.0,0.0
+F_esters_ethac,ethyl_acetate,Ethyl acetate,0.88,gaussian_ot_sparse,sensory_raw,11,0.0,0.0,0.0,0.0
+F_esters_ethac,ethyl_acetate,Ethyl acetate,0.88,mean_shift_baseline,chemical_scaled,11,0.0,0.0,0.0,0.0
+F_esters_ethac,ethyl_acetate,Ethyl acetate,0.88,mean_shift_baseline,sensory_raw,11,0.0,0.0,0.0,0.0
+F_hops_all,cis.dihydro.beta.terpineol,Cis-dihydro-β-terpineol,0.87,gaussian_ot_sparse,chemical_scaled,11,0.0,0.0,0.0,0.0
+F_hops_all,cis.dihydro.beta.terpineol,Cis-dihydro-β-terpineol,0.87,gaussian_ot_sparse,sensory_raw,11,0.0,0.0,0.0,0.0
+F_hops_all,cis.dihydro.beta.terpineol,Cis-dihydro-β-terpineol,0.87,mean_shift_baseline,chemical_scaled,11,0.0,0.0,0.0,0.0
+F_hops_all,cis.dihydro.beta.terpineol,Cis-dihydro-β-terpineol,0.87,mean_shift_baseline,sensory_raw,11,0.0,0.0,0.0,0.0

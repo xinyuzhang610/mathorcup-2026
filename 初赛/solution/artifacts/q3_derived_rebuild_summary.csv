@@ -1,0 +1,6 @@
+feature,selected_model,best_candidate,r2_mean,r2_min,actual_negative_rate,predicted_negative_rate,rebuild_applied,rule
+acids_sum,gradient_boosting,gradient_boosting,0.9234719285396956,0.8670304793884299,0.18387837062535858,0.18387837062535858,True,mean R2>=0.80; minimum fold R2>=0.75; negative-rate gap<=0.08
+aroma_hops_sum,gradient_boosting,gradient_boosting,0.8519482818740052,0.8116253921299635,0.0,0.0,True,mean R2>=0.80; minimum fold R2>=0.75; negative-rate gap<=0.08
+esters_sum,extra_trees,extra_trees,0.9194810165634412,0.9075251766264888,0.03193727290112832,0.024000764964620388,True,mean R2>=0.80; minimum fold R2>=0.75; negative-rate gap<=0.08
+kcalperc,joint_empirical_marginal,gradient_boosting,0.7795607177041187,0.6121494313845628,0.0,0.0,False,mean R2>=0.80; minimum fold R2>=0.75; negative-rate gap<=0.08
+sulfur_sum,gradient_boosting,gradient_boosting,0.8181873486007835,0.7841839805131823,0.011952572193536048,0.0,True,mean R2>=0.80; minimum fold R2>=0.75; negative-rate gap<=0.08

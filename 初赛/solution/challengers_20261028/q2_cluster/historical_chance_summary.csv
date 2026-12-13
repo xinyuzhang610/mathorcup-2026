@@ -1,0 +1,16 @@
+method,unit,resampling,n_targets,mean_jaccard,mean_nogueira,mean_set_size,total_empty
+V4_mdi,molecule,V4 same60 stratified bootstrap,50,0.20980225988700568,0.2868412270975237,3.0,0
+V4_score_two,molecule,V4 same60 stratified bootstrap,50,0.2131276836158192,0.29278784518718,3.0,0
+V4_skill_positive_perm,molecule,V4 same60 stratified bootstrap,50,0.22127683615819213,0.3026454054244329,3.0,0
+V5_adaptive_marginal,fixed_scope_cluster,"V5 stratified complementary near-half, unequal halves possible",10,0.33061946561946565,0.4106552790594976,2.3925,75
+V5_adaptive_marginal,molecule,"V5 stratified complementary near-half, unequal halves possible",10,0.1859708426375093,0.25378106584069576,2.3925,75
+V5_adaptive_within_style,fixed_scope_cluster,"V5 stratified complementary near-half, unequal halves possible",10,0.14558860958860959,0.19834013706798878,1.97,111
+V5_adaptive_within_style,molecule,"V5 stratified complementary near-half, unequal halves possible",10,0.10186126587213544,0.14420753755241672,1.97,111
+V5_initial_marginal,fixed_scope_cluster,"V5 stratified complementary near-half, unequal halves possible",10,0.22107033957033959,0.29833388260480226,2.7125,35
+V5_initial_marginal,molecule,"V5 stratified complementary near-half, unequal halves possible",10,0.16936521136521138,0.23840547532016476,2.7125,35
+V5_initial_within_style,fixed_scope_cluster,"V5 stratified complementary near-half, unequal halves possible",10,0.13285968243226307,0.19436370669131015,2.7350000000000003,15
+V5_initial_within_style,molecule,"V5 stratified complementary near-half, unequal halves possible",10,0.1096980796980797,0.16096767149968444,2.7350000000000003,15
+rank_marginal_redundancy025,molecule,V4 same60 stratified bootstrap,50,0.22707909604519774,0.31530631677138893,3.0,0
+rank_marginal_spearman,molecule,V4 same60 stratified bootstrap,50,0.26704632768361586,0.35960613900769145,3.0,0
+rank_style_residual_redundancy025,molecule,V4 same60 stratified bootstrap,50,0.15398870056497174,0.21856778780998654,3.0,0
+rank_style_residual_spearman,molecule,V4 same60 stratified bootstrap,50,0.18470395480225987,0.25370515866730037,3.0,0

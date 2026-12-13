@@ -1,0 +1,24 @@
+FOLD 0 40  fold  dim  rate  n  common_mae  all_mae  extra_mae  coverage   width
+    0   40   0.0 84     0.43985  0.43985        NaN   0.91667 4.25495
+    0   40   0.7 84     0.44926  0.44926        NaN   0.91667 4.24738
+FOLD 0 50  fold  dim  rate  n  common_mae  all_mae  extra_mae  coverage   width
+    0   50   0.0 84     0.43916  0.45649    0.52582   0.92857 4.54517
+    0   50   0.7 84     0.44914  0.46704    0.53863   0.91667 4.56298
+FOLD 1 40  fold  dim  rate  n  common_mae  all_mae  extra_mae  coverage   width
+    1   40   0.0 83     0.42584  0.42584        NaN   0.95181 4.51367
+    1   40   0.7 83     0.44356  0.44356        NaN   0.96386 4.59331
+FOLD 1 50  fold  dim  rate  n  common_mae  all_mae  extra_mae  coverage  width
+    1   50   0.0 83     0.42618  0.42702    0.43038   0.95181 4.4858
+    1   50   0.7 83     0.44389  0.44482    0.44851   0.96386 4.5784
+FOLD 2 40  fold  dim  rate  n  common_mae  all_mae  extra_mae  coverage   width
+    2   40   0.0 83     0.43569  0.43569        NaN   0.92771 4.61125
+    2   40   0.7 83     0.44624  0.44624        NaN   0.92771 4.59024
+FOLD 2 50  fold  dim  rate  n  common_mae  all_mae  extra_mae  coverage   width
+    2   50   0.0 83     0.43505  0.43920    0.45582   0.91566 4.59155
+    2   50   0.7 83     0.44606  0.45073    0.46941   0.91566 4.58141
+SUMMARY           fold         n  common_mae  all_mae  extra_mae  coverage    width
+dim rate                                                                   
+40  0.0    1.0  83.33333     0.43379  0.43379        NaN   0.93206  4.45996
+    0.7    1.0  83.33333     0.44635  0.44635        NaN   0.93608  4.47698
+50  0.0    1.0  83.33333     0.43346  0.44090    0.47067   0.93201  4.54084
+    0.7    1.0  83.33333     0.44636  0.45419    0.48552   0.93206  4.57426

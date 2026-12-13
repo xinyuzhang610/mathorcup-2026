@@ -1,0 +1,12 @@
+beer,derived_fields,max_abs_source_rebuild_change,max_abs_q1_raw_delta_rebuild_src,max_abs_q1_upper_delta_rebuild_src,max_abs_q1_raw_delta_residual_anchor_src,max_abs_q1_upper_delta_residual_anchor_src
+124,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.021135605848349857,0.01040146465796088,0.0,0.0,0.0
+81,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.06583815157497752,0.0024171822623135775,0.0,0.0,0.0
+218,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.09004241781832825,0.002381896336040523,0.0,0.0,0.0
+96,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.030431531579705393,0.001930386031422704,0.0,0.0,0.0
+230,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.07430992166906503,0.004363045547745248,0.0,0.0,0.0
+185,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.11235587393533786,0.01599499454341602,0.0,0.0,0.0
+139,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.14043378823954886,0.014652972384135432,0.00848406445250438,0.0,0.0
+209,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.13330809664013432,0.01456675845538391,0.0032374307700711036,0.0,0.0
+119,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.06038633971524371,0.00963691341418027,0.030332802234222633,0.0,0.0
+90,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.054670444256998296,0.014237329967528689,0.009017696839694445,0.0,0.0
+28,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,0.11692190431596172,0.005064443263839591,0.0,0.0,0.0

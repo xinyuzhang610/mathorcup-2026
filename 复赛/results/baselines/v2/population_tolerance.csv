@@ -1,0 +1,7 @@
+﻿experiment,technique,coverage,width
+alternate,copula_rank,0.836,4.3736759989758545
+alternate,tail_lp,0.824,4.162711499404423
+alternate,tail_scale,0.848,4.249084123807493
+matched,copula_rank,0.916,4.806896431085881
+matched,tail_lp,0.916,4.588385666873725
+matched,tail_scale,0.9186666666666666,4.484637058352205

@@ -1,0 +1,4 @@
+fold,n_mc_shifts,n_unique_shifts,note
+0,20,17,"Monte Carlo computational repeats, no independent-replication inference"
+1,20,18,"Monte Carlo computational repeats, no independent-replication inference"
+2,20,18,"Monte Carlo computational repeats, no independent-replication inference"

@@ -1,0 +1,11 @@
+﻿repeat,fold,rate,mechanism,chosen,validation_n
+0,0,0.0,mcar,conditional_fusion,28
+0,0,0.3,mcar,conditional_fusion,28
+0,0,0.5,mcar,v3_head,28
+0,0,0.7,mcar,v3_head,28
+0,0,0.3,by_origin,conditional_fusion,28
+0,0,0.5,by_origin,v3_head,28
+0,0,0.7,by_origin,v3_head,28
+0,0,0.3,mnar_low,conditional_fusion,28
+0,0,0.5,mnar_low,v3_head,28
+0,0,0.7,mnar_low,v3_head,28

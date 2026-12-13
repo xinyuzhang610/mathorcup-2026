@@ -1,0 +1,4 @@
+metric,value
+distance_replay_max_abs_error,2.0605739337042905e-13
+sensory_replay_max_abs_error,1.1102230246251565e-16
+nonzero_designs,3.0

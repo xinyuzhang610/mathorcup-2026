@@ -1,0 +1,9 @@
+﻿measure,value,source
+independent_beers,250,official attachment 1.csv
+chemical_features,231,official attachment 1.csv excluding 3 identifiers
+sensory_targets,50,official attachment 4.csv excluding 3 identifiers
+fine_styles,22,official attachment 1.csv
+raw_panel_ratings,2197,author raw sensory v4
+raw_tasters,16,author raw sensory v4
+z_reconciled_dimensions,38,unique 38-d fingerprint audit
+z_unresolved_dimensions,12,remaining dimensions not used as mapping authority

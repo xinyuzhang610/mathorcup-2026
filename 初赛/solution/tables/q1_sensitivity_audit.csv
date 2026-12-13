@@ -1,0 +1,8 @@
+﻿check,status,evidence
+beer-level outer split,PASS,250 unique beers; saved 3 outer test masks are disjoint and cover each beer once
+consensus-grade rounding,PASS,y_grade equals floor(y_raw + 0.5) for every beer-target cell
+raw panel fingerprint,PASS,250 one-to-one beer matches from 38 reproducible targets; 12 z-score target differences remain explicitly unresolved
+rating-record vs equal-taster weighting,PASS,Repeated records were averaged within beer×taster before equal-taster aggregation; continuous mean MAE=0.003223; consensus grade flips=43/12500 (0.344%). Main record-weighted definition is unchanged.
+Q1 preprocessing/selection leakage source review,PASS,"Candidate feature builder fits on the supplied fold; inner candidates fit only X[tr]/Y[tr]; outer nested_fit receives outer-train rows; test predictions use X[te] (q1.py Candidate:154-245, nested_fit:386-430, run:448-642). Static source check, not runtime proof."
+chemical-origin threshold prior grouping,PASS,Threshold-prior groups use the feature dictionary origin field rather than file-provenance source (q1.py FeatureBuilder:80-151).
+ordinal metric constant-dimension rule,PASS,grade_accuracy/within1/grade_MAE count every beer-target cell; quadratic kappa excludes a target only when truth and prediction together contain one class (common.py grade_metrics:124-140).

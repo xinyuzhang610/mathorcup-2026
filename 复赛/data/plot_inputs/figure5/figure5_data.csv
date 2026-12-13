@@ -1,0 +1,15 @@
+field,module,contribution,lo,hi
+aftertaste,acid,-0.049,-0.141,0.034
+aftertaste,bitterness,-0.112,-0.235,0.010
+aftertaste,body_solids,-0.023,-0.120,0.057
+aftertaste,ethanol,-0.222,-0.396,-0.081
+aftertaste,ethyl_esters,-0.139,-0.303,0.019
+aftertaste,higher_alcohols,-0.058,-0.165,0.024
+aftertaste,sulfur,-0.005,-0.177,0.163
+body,acid,0.007,-0.059,0.075
+body,bitterness,-0.077,-0.184,0.005
+body,body_solids,-0.035,-0.108,0.028
+body,ethanol,-0.167,-0.373,0.003
+body,ethyl_esters,-0.136,-0.270,0.013
+body,higher_alcohols,-0.061,-0.144,0.024
+body,sulfur,0.048,-0.102,0.205

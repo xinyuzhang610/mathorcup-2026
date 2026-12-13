@@ -1,0 +1,2 @@
+seed,outer_folds,inner_folds,kappa_selected_final,reconstructed_fields,ot_l1,ot_target_weight,elapsed_seconds,n_beers,n_features,thread_limit,key_compound_join_status
+20261027,3,3,2.0,acids_sum;aroma_hops_sum;esters_sum;sulfur_sum,2.0,2.0,292.64870949997567,250,231,3,complete

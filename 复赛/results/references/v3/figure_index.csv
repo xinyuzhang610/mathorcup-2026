@@ -1,0 +1,17 @@
+﻿figure,title,panels
+f01_architecture,观测化学到风格与感官决策,2
+f02_polar,三种风格的原量尺感官画像,3
+f03_fingerprint,化学与感官的联合指纹,2
+f04_surface,酒体响应曲面与实际样本支持域,2
+f05_forest,低醇风味差值的化学模块分解,2
+f06_external,跨研究感官排序的可迁移性,2
+f07_falsification,风格混杂与低醇留组检验,2
+f08_performance,三代模型的缺失性能曲线,2
+f09_failure,重缺失时的风格混淆与罕见类,2
+f10_geometry,化学结构恢复与缺失机制,2
+f11_frontier,预训练模型与监督学习的实测对照,2
+f12_budget,相同测量预算下的风格识别,2
+f13_assays,自适应检测如何分配测量次数,2
+f14_risk,五项代理缺陷的依赖与校准,2
+f15_intervals,四十项感官区域的覆盖和宽度,2
+f16_transfer,跨任务共享和负迁移控制,2

@@ -1,0 +1,52 @@
+target,display_name,mapping_source
+A_malt_all,Malt aroma - overall,official attachment 8.xlsx / Sensory names
+A_malt_grain,Malt aroma - grain,official attachment 8.xlsx / Sensory names
+A_malt_bread,Malt aroma - bread,official attachment 8.xlsx / Sensory names
+A_malt_cara,Malt aroma - caramel,official attachment 8.xlsx / Sensory names
+A_malt_burn,Malt aroma - smoked,official attachment 8.xlsx / Sensory names
+A_hops_all,Hops aroma - overall,official attachment 8.xlsx / Sensory names
+A_hops_citrus,Hops aroma - citrus,official attachment 8.xlsx / Sensory names
+A_hops_tropical,Hops aroma - tropical fruit,official attachment 8.xlsx / Sensory names
+A_hops_noble,Hops aroma - grassy,official attachment 8.xlsx / Sensory names
+A_hops_woody,Hops aroma - woody,official attachment 8.xlsx / Sensory names
+A_esters_all,Esters aroma - overall,official attachment 8.xlsx / Sensory names
+A_esters_ethac,Esters aroma - nail polish,official attachment 8.xlsx / Sensory names
+A_esters_isoaa,Esters aroma - banana,official attachment 8.xlsx / Sensory names
+A_esters_flower,Esters aroma - floral,official attachment 8.xlsx / Sensory names
+A_esters_fruity,Esters aroma - fruity,official attachment 8.xlsx / Sensory names
+F_malt_all,Malt taste - overall,official attachment 8.xlsx / Sensory names
+F_malt_grain,Malt taste - grain,official attachment 8.xlsx / Sensory names
+F_malt_bread,Malt taste - bread,official attachment 8.xlsx / Sensory names
+F_malt_cara,Malt taste - caramel,official attachment 8.xlsx / Sensory names
+F_malt_burn,Malt taste - smoked,official attachment 8.xlsx / Sensory names
+F_hops_all,Hops taste - overall,official attachment 8.xlsx / Sensory names
+F_hops_citrus,Hops taste - citrus,official attachment 8.xlsx / Sensory names
+F_hops_tropical,Hops taste - tropical fruit,official attachment 8.xlsx / Sensory names
+F_hops_noble,Hops taste - grassy,official attachment 8.xlsx / Sensory names
+F_hops_woody,Hops taste - woody,official attachment 8.xlsx / Sensory names
+F_esters_all,Esters taste - overall,official attachment 8.xlsx / Sensory names
+F_esters_ethac,Esters taste - nail polish,official attachment 8.xlsx / Sensory names
+F_esters_isoaa,Esters taste - banana,official attachment 8.xlsx / Sensory names
+F_esters_flower,Esters taste - floral,official attachment 8.xlsx / Sensory names
+F_esters_fruity,Esters taste - fruity,official attachment 8.xlsx / Sensory names
+acidity,Acidity,official attachment 8.xlsx / Sensory names
+bitternes,Bitterness,official attachment 8.xlsx / Sensory names
+sweetness,Sweetness,official attachment 8.xlsx / Sensory names
+X4vg,4-vinyl guaiacol,official attachment 8.xlsx / Sensory names
+diacetyl,Diacetyl,official attachment 8.xlsx / Sensory names
+dms,Dimethyl sulfide,official attachment 8.xlsx / Sensory names
+metallic,Metallic,official attachment 8.xlsx / Sensory names
+stale_hops,Stale hops,official attachment 8.xlsx / Sensory names
+t2n,Trans-2-nonenal,official attachment 8.xlsx / Sensory names
+orange,Orange,official attachment 8.xlsx / Sensory names
+coriander,Coriander,official attachment 8.xlsx / Sensory names
+clove,Clove,official attachment 8.xlsx / Sensory names
+lactic,Lactic acid,official attachment 8.xlsx / Sensory names
+acetic,Acetic acid,official attachment 8.xlsx / Sensory names
+barnyard,Barnyard,official attachment 8.xlsx / Sensory names
+alcohol,Alcohol,official attachment 8.xlsx / Sensory names
+aftertaste,Aftertaste,official attachment 8.xlsx / Sensory names
+body,Body,official attachment 8.xlsx / Sensory names
+co2,Carbonation,official attachment 8.xlsx / Sensory names
+overall,"Overall appreciation_x000D_
+(Trained panel)",official attachment 8.xlsx / Sensory names

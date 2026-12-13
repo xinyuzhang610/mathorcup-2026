@@ -1,0 +1,13 @@
+torch==2.14.0
+tabpfn==2.2.1
+tabpfn-common-utils==0.2.23
+huggingface-hub==0.36.2
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+scikit-learn==1.6.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+openpyxl==3.1.5
+einops==0.8.2
+pydantic-settings==2.16.4
