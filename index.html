@@ -8,13 +8,14 @@
 <meta name="theme-color" content="#2f6f8f">
 <style>
 :root{
-  --bg:#f6f7f9; --card:#fff; --ink:#16202a; --ink2:#3d4a57; --muted:#6b7885;
-  --line:#e3e7ec; --accent:#2f6f8f; --accent2:#4f9cbf; --accent-soft:#eaf2f7;
-  --ok:#26714f; --warn:#96631a; --radius:14px;
+  /* 数模项目专属色系：啤酒琥珀 / 铜色 */
+  --bg:#faf7f2; --card:#fffdf9; --ink:#241a12; --ink2:#4a3a2c; --muted:#8a7663;
+  --line:#eae0d4; --accent:#b5651d; --accent2:#d9863f; --accent-soft:#f6ebdf;
+  --ok:#3f6b46; --warn:#8a5a12; --radius:14px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+body{margin:0;background:radial-gradient(1200px 520px at 78% -120px,#f6e7d2 0%,var(--bg) 62%);color:var(--ink);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
@@ -23,7 +24,7 @@ a:hover{text-decoration:underline}
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
 .topbar{display:flex;align-items:center;gap:18px;height:58px}
 .brand{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--ink)}
-.brand .mark{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.brand .mark{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#a8541a,#d9863f);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
 nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
 nav a{padding:6px 11px;border-radius:8px;color:var(--ink2);font-size:14.5px}
 nav a:hover{background:var(--accent-soft);text-decoration:none}
@@ -57,13 +58,13 @@ h2{font-size:23px;margin:0 0 6px;letter-spacing:-.2px}
 /* 表格 */
 table{width:100%;border-collapse:collapse;font-size:14.5px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--muted);font-weight:600;font-size:13px;background:#fafbfc}
+th{color:var(--muted);font-weight:600;font-size:13px;background:#fdf8f1}
 tr:last-child td{border-bottom:none}
 .badge{display:inline-block;padding:2px 8px;border-radius:6px;font-size:12px;background:var(--accent-soft);color:var(--accent);margin-right:6px}
 .badge-ok{background:#e8f5ee;color:var(--ok)}
 .badge-warn{background:#fdf3e3;color:var(--warn)}
-code{background:#f1f3f5;padding:1px 6px;border-radius:5px;font-size:13.5px;font-family:ui-monospace,Consolas,monospace}
-pre{background:#0f1b24;color:#e6edf3;padding:16px 18px;border-radius:12px;overflow:auto;font-size:13.5px;line-height:1.6}
+code{background:#f5ece0;padding:1px 6px;border-radius:5px;font-size:13.5px;font-family:ui-monospace,Consolas,monospace}
+pre{background:#2a1d12;color:#f6ece1;padding:16px 18px;border-radius:12px;overflow:auto;font-size:13.5px;line-height:1.6}
 pre code{background:none;padding:0;color:inherit}
 
 /* 图 */
