@@ -8,3 +8,4 @@ reproduction_full/
 *.pkl
 *.npz
 .DS_Store_preview.png
+.figdeps/
