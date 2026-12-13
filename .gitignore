@@ -7,4 +7,4 @@ reproduction_full/
 *.joblib
 *.pkl
 *.npz
-.DS_Store
+.DS_Store_preview.png
