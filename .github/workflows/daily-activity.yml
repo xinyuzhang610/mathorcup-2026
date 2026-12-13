@@ -1,0 +1,26 @@
+name: daily-activity
+on:
+  schedule:
+    - cron: '35 0 * * *'      # 北京时间 08:35
+    - cron: '35 12 * * *'     # 北京时间 20:35
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 每日心跳提交
+        run: |
+          git config user.name "xinyuzhang610"
+          git config user.email "xinyuzhang610@users.noreply.github.com"
+          mkdir -p _meta
+          printf '{\n  "last": "%s",\n  "note": "daily heartbeat"\n}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > _meta/heartbeat.json
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "chore: 每日心跳 $(date -u +%F)"
+            git push
+          fi
