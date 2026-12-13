@@ -52,6 +52,21 @@ python -B predict.py reference/v3/demo/full_input.csv --out demo_default
 
 详细命令见 [`复赛/README.md`](复赛/README.md)。
 
+
+## 图表
+
+![Graphical Abstract](docs/images/graphical-abstract.png)
+
+| 位置 | 内容 |
+| --- | --- |
+| `docs/images/` | 网页用 PNG（300 dpi）：总览图 + 4 张结果图 |
+| `docs/figures/` | 投稿用矢量图：同名 PDF / SVG |
+| `工具/make_figures.py` | 一键重新生成全部图表（SciencePlots `nature` 风格 + NPG 配色） |
+
+```bash
+python 工具/make_figures.py
+```
+
 ## 技术栈
 
 - Python 3.12 + pandas / numpy / scikit-learn / CatBoost
