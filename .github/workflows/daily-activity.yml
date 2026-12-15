@@ -1,8 +1,7 @@
 name: daily-activity
 on:
   schedule:
-    - cron: '35 0 * * *'      # 北京时间 08:35
-    - cron: '35 12 * * *'     # 北京时间 20:35
+    - cron: '20 */2 * * *'    # 每 2 小时一次（UTC :20），与保研仓库错开
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -14,20 +13,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: 每日心跳提交
+      - name: 每日心跳提交（每天最多一次）
         run: |
           set -e
           git config user.name "xinyuzhang610"
           git config user.email "xinyuzhang610@users.noreply.github.com"
+          TODAY=$(date -u +%F)
           mkdir -p _meta
-          printf '{\n  "last": "%s",\n  "note": "daily heartbeat"\n}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > _meta/heartbeat.json
-          git add -A
-          if git diff --cached --quiet; then
-            echo "no change"
+          if [ -f _meta/heartbeat.json ] && grep -q "$TODAY" _meta/heartbeat.json; then
+            echo "今日心跳已提交，跳过"
             exit 0
           fi
-          git commit -m "chore: 每日心跳 $(date -u +%F)"
-          # 先同步远端，避免并发推送被拒
+          printf '{\n  "last": "%s",\n  "note": "daily heartbeat"\n}\n' "$TODAY" > _meta/heartbeat.json
+          git add -A
+          git commit -m "chore: 每日心跳 $TODAY"
           git pull --rebase --autostash origin main || true
           for i in 1 2 3; do
             if git push; then
