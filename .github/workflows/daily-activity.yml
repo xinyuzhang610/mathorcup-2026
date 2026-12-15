@@ -1,7 +1,7 @@
 name: daily-activity
 on:
   schedule:
-    - cron: '20 */2 * * *'    # 每 2 小时一次（UTC :20），与保研仓库错开
+    - cron: '20 */3 * * *'    # 每 3 小时一次（UTC :20），与保研仓库错开
   workflow_dispatch: {}
 permissions:
   contents: write
